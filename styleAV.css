@@ -1,0 +1,114 @@
+html
+{
+  animation: gradientMove 7s ease infinite;
+  background: linear-gradient(to right, #c2ffcc, #abffb9, #82ff97, #64ff7e);
+  background-size: 400% 400%;
+}
+
+@keyframes button{
+  from {transform:translateY(0);}
+  to {transform:translateY(-1px);}
+}
+@keyframes buttonobr{
+  from{ transform:translateY(-1px);}
+  to{transform:translateY(0);}
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.ful{
+    display:flex;
+    font-family:arial;
+    background-color:rgb(255, 255, 255);
+    justify-content:center;  /* по горизонтали */
+  align-items: center;       /* по вертикали */
+  height: 70vh;             /* чтобы занять всю высоту экрана */
+  flex-direction: column;    /* если элементы идут вертикально */
+  border: 5px solid;
+  width:270px;
+
+  position:absolute;
+  right:43%;
+  top:15%;
+  border-radius: 5px 5px 10px 10px;
+  box-shadow: 3px 3px 3px 3px grey;
+}
+.But{
+  position:absolute;
+  top:90%;
+  left:20%;
+  background-image: linear-gradient(210deg, #51ca49, #57c073);
+  border:none;
+  border-radius: 5px;
+  width: 160px;
+  height:40px;
+ font-family:arial;
+ cursor:pointer;
+ animation: buttonobr 1s ease;
+}
+.But:hover {
+  animation: button 1s ease forwards;
+
+}
+.text{
+  text-decoration: none;
+  color: white;
+  outline:none;
+}
+
+ 
+label{
+  font-family:arial;
+  color:green;
+}
+
+.glav {
+  display: flex;                    /* для выравнивания слова автор. две нижнее строки работают только при flex */
+  justify-content: center;         /* по горизонтали */
+  align-items: center;             /* по вертикали */
+ background-color: #245824;
+  height: 50px;
+  width: 230px;
+  padding: 3px 16px 15px 15px;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  border: 5px solid #3a493a;
+  border-top-color: #245824;
+  border-left-color: #245824;
+  border-right-color: #245824;
+  border-radius: 0 0px 5px 5px;
+  box-shadow: 0 0 3px 0 black;
+ 
+}
+.glav-text{
+  font-size: 30px;
+  color: white;
+  	
+  background-clip: text;
+ olor: transparent; /*уберает обычный цвет текста чтобы бы виден градиетн*/
+}
+.obr-text{
+  font-family:arial;
+ position:absolute;
+ left:39%;
+ top:74%;
+ z-index:10;
+ font-size:14px;
+ 	color: #2a7c2a;
+}
+
+input::placeholder{ /*текст в полях ввода*/
+  
+  
+  color: #c4f9c4; font-style: arial;
+}
+input{   /*сами поля ввода*/
+ border: 5px solid #92f192;
+ background-color:#2dc62d;
+  outline:none;
+}
